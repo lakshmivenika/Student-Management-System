@@ -1,8 +1,8 @@
-# Student Record Management System
+# Student Management System
 
 ## Description
 
-A console-based Student Record Management System developed using Python and SQLite. The application allows users to manage student records through CRUD (Create, Read, Update, Delete) operations.
+A console-based Student Management System developed using Python and SQLite. The application allows users to manage student records through CRUD (Create, Read, Update, and Delete) operations.
 
 ## Features
 
@@ -24,7 +24,7 @@ A console-based Student Record Management System developed using Python and SQLi
 ## Project Structure
 
 ```
-Student_Record_System/
+Student-Management-System/
 │
 ├── main.py
 ├── database.py
@@ -49,6 +49,10 @@ python main.py
 ## Future Improvements
 
 - Search students by name
-- Export student records to CSV
+- Export records to CSV
 - Graphical User Interface (Tkinter)
 - User authentication
+
+## Author
+
+Lakshmi Venika
