@@ -7,7 +7,8 @@ while True:
     print("2. View Students")
     print("3. Search Student")
     print("4. Update Student")
-    print("5. Exit")
+    print("5. delete student")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
